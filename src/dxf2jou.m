@@ -96,19 +96,6 @@ write_vtu(ucoord,face,5,outf_name);
 fprintf(1,'complete!\n');
 end
 
-% This function finds unsorted unique
-function [b, im, in] = uunique(a)
-    [~, im, in] = unique(a, 'rows','first');
-    if nargout > 2
-        [ia, tmp] = sort(im);
-        [~, in] = ismember(in, tmp);
-        clear tmp
-    else
-       im = sort(im);
-    end
-    b = a(ia,:);
-end
-
 % This function writes a VTU ASCII file
 function write_vtu(coord,connect,VTK_etype,outf_name)
 outf=fopen(outf_name,'w');

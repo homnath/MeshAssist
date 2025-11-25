@@ -90,7 +90,7 @@ for i_poly=1:npoly
     % skip until just before the first VERTEX after POLYLINE
     for i_line=1:nskip(i_poly); fgetl(inpf); end    
     for i_vert=1:nvert(i_poly)
-        fgetl(inpf); % VERTEX
+        fgetl(inpf) % VERTEX
         fgetl(inpf);
         fgetl(inpf);
 
