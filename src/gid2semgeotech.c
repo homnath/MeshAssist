@@ -288,7 +288,7 @@ while(!feof(inf)){
       if(iz==1)fprintf(outf_bc[2],"%d %d\n",ielmt,iface);
     }
     fclose(tempf);
-    unlink("temp_bc");
+    remove("temp_bc");
     fclose(outf_bc[0]);
     fclose(outf_bc[1]);
     fclose(outf_bc[2]);
