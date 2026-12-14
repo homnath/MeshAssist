@@ -10,12 +10,12 @@
 # Only input is the geotiff file as 'infname'. Be careful with the input file 
 # extension; geotiffs can end with '.tif' of '.tiff' which will effect reading.
 # Provide file to convert:
-#infname = 'bathymetry_sumatra.tiff'
+# infname = 'bathymetry_sumatra.tiff'
 #
 # Output:
 # User must provide a name for the vti file, as well as the variable of interest
 # Provide name for output file
-#outFile = 'bathymetry_sumatra_xyz.utm'
+# outFile = 'bathymetry_sumatra_xyz.utm'
 #==============================================================================
 import rasterio as rio
 import math as mt
