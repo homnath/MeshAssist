@@ -46,9 +46,7 @@ void removeExtension(char *filename, char *noextfile)
 /*======================================*/
 
 /* This function had been imported from e3d by shawn larsen. */
-void getFileName(filename, head, tail, number, max)
-char *filename, *head, *tail;
-int number, max;
+void getFileName(char *filename, char *head, char *tail, int number, int max)
 {
 	int digits;
 	char ext[10], format[20];
@@ -77,9 +75,7 @@ int number, max;
 /* This function had been imported from e3d by Shawn Larsen. */
 /* Function to open file name inputted through command line. */
 FILE *
-getFile(argc, argv)
-int    argc;
-char **argv;
+getFile(int argc, char **argv)
 {
 	FILE *file;
 	if (argc == 1) return(stdin);
@@ -370,16 +366,14 @@ int matchfirstword(char *s1, char *s2)
 /* 	This function extracts and returns the string in the first quotes. */
 int getfirstquote(char *s1, char *s2)
 {
-	int i, nchar, ipos1,ipos2,nquote,num;
+	int i, nchar, ipos1,ipos2,num;
 	char temp[62];
 
 	nchar=strlen(s1);
-	nquote=0; /* Default value */
 	num=0;
 	ipos1=ipos2=0;
 	for(i=0; i<nchar; i++){
 		if(s1[i]=='"'){ /* Integer exression! */
-			nquote=i;
 			num=num+1;
 			if(num==1){
 				ipos1=i;
